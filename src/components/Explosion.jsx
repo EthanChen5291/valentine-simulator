@@ -13,7 +13,7 @@ export default function Explosion({ resolveSrc, onRetry }) {
   const [showRetry, setShowRetry] = useState(false);
 
   useEffect(() => {
-    if (videoRef.current) {
+    if (videoRef.current && VIDEOS.explosion) {
       videoRef.current.src = resolveSrc(VIDEOS.explosion);
       videoRef.current.load();
       videoRef.current.play().catch(() => {});
@@ -29,7 +29,9 @@ export default function Explosion({ resolveSrc, onRetry }) {
 
   return (
     <div className="explosion-container">
-      <video ref={videoRef} className="explosion-video" muted playsInline />
+      {VIDEOS.explosion && (
+        <video ref={videoRef} className="explosion-video" muted playsInline />
+      )}
 
       {showText && <div className="explosion-text">{EXPLOSION_MESSAGE}</div>}
 

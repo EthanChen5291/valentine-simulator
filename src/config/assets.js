@@ -18,7 +18,9 @@ export const VIDEOS = {
   no4: art('valentine_no_4.mp4'),
   paperYesClick: art('valentine_paper_yes_click.mp4'),
   yes: art('valentine_yes.mp4'),
-  explosion: art('explosion.mp4'),
+  // No clip ships for the hidden ending yet, so it plays as text on black.
+  // To add one, drop explosion.mp4 into public/assets/art and use art('explosion.mp4').
+  explosion: null,
 };
 
 export const IMAGES = {

@@ -141,9 +141,12 @@ export function useVideoStage() {
   useEffect(() => {
     const cache = blobCache.current;
 
-    Object.values(VIDEOS).forEach((src) => {
+    Object.values(VIDEOS).filter(Boolean).forEach((src) => {
       fetch(src)
-        .then((res) => res.blob())
+        .then((res) => {
+          if (!res.ok) throw new Error(`${src}: ${res.status}`);
+          return res.blob();
+        })
         .then((blob) => { cache[src] = URL.createObjectURL(blob); })
         .catch(() => {});
     });
