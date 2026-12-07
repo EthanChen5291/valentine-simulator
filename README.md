@@ -1,41 +1,20 @@
 # be my valentine
 
-A little hand-drawn, point-and-click film that asks you to be its valentine and then refuses to take no for an answer.
+### [▶ Demo](https://valentine-simulator.vercel.app)
 
-### [▶ Play it](https://valentine-simulator.vercel.app)
-
-Sound on. Desktop works best.
-
-So you want to hand your "special other" a card. What could their answer be?
-
-| The question | The wrong answer |
+| ![](docs/media/default.jpg) | ![](docs/media/scared.jpg) |
 | --- | --- |
-| ![the card, held out, waiting for a yes](docs/media/default.jpg) | ![oh. oh no.](docs/media/scared.jpg) |
-
-There are right answers. There are also incorrect answers. Our service ensures that they choose correctly :)
-
-And when they do, cheers!
 
 <p align="center">
   <img src="docs/media/celebration.jpg" width="640" alt="arms up, confetti everywhere" />
 </p>
 
-## What's in here
-
-**10 hand-animated scenes**, drawn, voiced, and scored from scratch — **40+ original assets**: 13 video clips, a dozen painted sprites, and 16 audio tracks synced to the scene.
+Consists of 10 hand-animated scenes, 40+ original assets, 13 video clips, a dozen painted sprites, and 16 audio tracks.
 
 | | | |
 | --- | --- | --- |
 | ![](docs/media/gallery-01.jpg) | ![](docs/media/gallery-02.jpg) | ![](docs/media/gallery-03.jpg) |
 | ![](docs/media/gallery-04.jpg) | ![](docs/media/gallery-05.jpg) | ![A dark room with the question typed out and yes / no buttons](docs/media/dark.jpg) |
-
-## A few notes on how it's built
-
-A single-page React app — with no backend or UI framework. Just the art, the audio, and a small amount of friendship and happiness!
-
-- Two stacked `<video>` slots swap once the next clip is ready, so cuts between scenes don't flash.
-- Clips that need sound keep it in a separate file, started on the same frame as the video.
-- Every clip is fetched into memory on load, so the scene changes play instantly.
 
 ## Stack
 
